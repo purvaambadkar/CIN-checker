@@ -1,0 +1,33 @@
+html <DOCTYPE html>
+  <html lang="en"> <head>,  <meta charset="UTF-8">,  <meta name="viewport" content="width=device-width, initial-scale=1.0">,  <title>CIN Checker | FileSure</title>, </head>.
+    <body>
+      <h1>CIN Checker | FileSure</h1>
+      <p>Paste one CIN or LLPIN per line, then click Check.</p>
+      <textarea id="cinInput" rows="8" placeholder="Enter CINs or LLPINs, one per line"></textarea> 
+      <button id="checkBtn">Check</button>
+      <div id="result"></div>
+      <script>
+
+document.getElementById("checkBtn").addEventListener("click", function () {
+
+    const values = document.getElementById("cinInput").value.trim();
+
+    const result = document.getElementById("result");
+
+    if (!values) {
+
+        result.textContent = "Please enter at least one CIN or LLPIN.";
+
+        return;
+
+    }
+
+    result.textContent = "Input received. Verification service is not connected yet.";
+
+});
+
+</script>
+
+</body>
+
+</html>
